@@ -1,0 +1,35 @@
+# Build outputs
+knapsack_solver
+knapsack_solver.exe
+*.exe
+*.o
+*.obj
+
+# Build directories
+obj/
+build/
+
+# IDE files
+.vscode/
+.vs/
+*.sln
+*.vcxproj*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# Testing outputs
+test_results.txt
+solution_*.txt
