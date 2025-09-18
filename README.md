@@ -348,12 +348,6 @@ make test
 
 이 프로젝트는 MIT 라이선스 하에 배포됩니다. 자세한 내용은 `LICENSE` 파일을 참조하세요.
 
-## 연락처
-
-- **개발자**: [Your Name]
-- **이메일**: [your.email@example.com]
-- **프로젝트 링크**: [https://github.com/yourusername/knapsack-problem](https://github.com/yourusername/knapsack-problem)
-
 ## 감사의 말
 
 이 프로젝트는 다음 자료들을 참고하여 개발되었습니다:
